@@ -1,0 +1,19 @@
+
+input{
+    color:black;
+    font-size: 20px;
+    text-align: center;
+}
+.tab table{
+
+    height: 70px;
+    width: 100%;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 18px;
+}
+.tab table tr td{
+    width: 70%;
+    height: 60px;
+    color: #7A2021;
+}

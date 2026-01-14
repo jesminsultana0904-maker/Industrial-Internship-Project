@@ -1,0 +1,172 @@
+
+.div1{
+    position: fixed;
+    width: 100%;
+    height: 200px;
+    margin-left: 450px;
+    
+}
+
+
+.div2{
+    position: fixed;
+    
+    width: 450px;
+    height: 100%;
+    margin-top: 100px;
+    box-shadow: rgb(0,0,0,0.3) 3px 10px 10px;
+}
+
+.div2 ul{
+    margin: 0;
+    padding: 20px 0;
+}
+
+.div2 ul li{
+    list-style: none;
+    line-height: 60px;
+}
+
+.div2 ul li a{
+    padding: 10px 20px;
+    color: #4AA02C;
+    display: block;
+    text-decoration: none;
+    border-bottom: 1px solidrgba(0,0,0,0.2);
+    font-size: 25px; 
+}
+
+.div2 ul li a:hover{
+    color: white;
+    background: #4AA02C;
+}
+
+
+
+ul li a i{
+    margin-right: 30px;
+}
+
+.div1 h1{
+    color: #4AA02C;
+    margin-top: 40px;
+}
+
+.div1 i{
+    margin-right: 10px;
+    margin-left: 50px;
+}
+
+.div1 p{
+    margin-left: 60%;
+    margin-top: -35px;
+    font-size: 25px;
+}
+
+
+
+
+input, select, button, label{
+    font-family: arial;
+    color: #333;
+    font-size: 20px;
+}
+.maindiv{
+    position: absolute;
+    width: 85%;
+    margin-left:240px;
+    top:270px;
+
+}
+.wrapper{  
+    background-size: cover;
+    background-repeat: no-repeat;  
+}
+
+.inner{
+    padding: 20px;
+    background: #fff;
+    margin: auto;
+    display: flex;
+
+}
+
+.inner form{
+    width: 100%;
+    padding-top: 20px;
+    padding-left: 10px;
+
+}
+
+.inner h1{
+    font-size: 35px;
+    margin-bottom: 80px;
+}
+
+.form-group{
+    display: flex;
+
+}
+.form-group input{
+    width:50%;
+    margin-right: 50px;
+}
+.form-group label{
+    width:11%;
+    margin-right: 20px;
+}
+
+.form-wrapper{
+    position:relative;
+    display: flex;
+}
+.form-wrapper label{
+    width:11%;
+    margin-right: 20px;
+}
+.form-wrapper input{
+    width: 50%;
+    margin-right: 50px;
+}
+.form-wrapper select{
+    width: 50%;
+    margin-right: 50px;
+}
+
+.form-control{
+    border: 1px solid #333;
+    border: none;
+    border-bottom: 1px solid #333;
+    display: block;
+    width: 100%;
+    height: 30px;
+    padding-right: 0;
+    margin-bottom: 25px;
+}
+select{
+    border-color: #4AA02C;
+}
+form button{
+    border: none;
+    width: 250px;
+    height: 51px;
+    margin: auto;
+    margin-top: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
+    background: #D21F3C;
+    color: white;
+}
+.h{
+    width: 100%;
+    height: 3px;
+    border: 0 none;
+    margin-right: 0px;
+    margin-left: 0px;
+    margin-top: -75px;
+    margin-bottom: 60px;;
+    background-color: black;
+}
